@@ -1,0 +1,486 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#650b20">
+<meta name="description" content="Discover DAGU Perfume — refined fragrances, timeless elegance and unforgettable scents.">
+<title>DAGU Perfume | Luxury in Every Scent</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+<style>
+:root{--wine:#650b20;--wine-dark:#430515;--wine-deep:#31030f;--cream:#fbf3e9;--ivory:#fffaf3;--sand:#f2e3d1;--gold:#bd9255;--gold-light:#dfc18f;--ink:#291a19;--muted:#78645d;--line:#e7d4bf;--shadow:0 14px 35px rgba(77,28,24,.09);--serif:"Playfair Display",Georgia,serif;--sans:"DM Sans",Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);line-height:1.55}a{color:inherit;text-decoration:none}button,input{font:inherit}.container{width:min(1220px,calc(100% - 64px));margin:auto}
+.announcement{height:30px;background:var(--wine);color:#f9e9d8;text-align:center;font-size:10px;letter-spacing:1.1px;display:flex;align-items:center;justify-content:center}
+.header{height:82px;background:rgba(255,250,243,.97);position:sticky;top:0;z-index:20;border-bottom:1px solid #e7d4bf}.nav{height:100%;display:flex;align-items:center;justify-content:space-between;gap:25px}.brand{display:flex;flex-direction:column;line-height:.9;color:var(--wine);min-width:145px}.brand-mark{font:600 35px var(--serif);letter-spacing:-2px}.brand-sub{font-size:8px;letter-spacing:5px;margin-left:17px;margin-top:5px}.navlinks{display:flex;align-items:center;gap:42px;font-size:13px;font-weight:600}.navlinks a{padding:10px 0;position:relative}.navlinks a:hover,.navlinks a.active{color:var(--wine)}.navlinks a.active:after{content:"";position:absolute;bottom:1px;left:50%;transform:translateX(-50%);width:4px;height:4px;background:var(--wine);border-radius:50%}.nav-right{display:flex;align-items:center;gap:18px}.nav-right button,.menu-toggle{border:0;background:none;color:var(--wine);font-size:19px;cursor:pointer}.cart-link{font-size:12px;display:flex;gap:9px;align-items:center}.cart-count{display:inline-grid;place-items:center;width:17px;height:17px;border-radius:50%;background:var(--wine);color:white;font-size:9px}.menu-toggle{display:none}
+.hero{height:min(760px,calc(100vh - 112px));min-height:570px;position:relative;overflow:hidden;background:url('assets/hero-ad.png') center center / cover no-repeat;display:flex;align-items:center}.hero:before{content:"";position:absolute;inset:-10%;background:radial-gradient(ellipse at 20% 4%,#fff9efaa,transparent 30%),linear-gradient(165deg,transparent 38%,#fff9ee88 39%,transparent 42%,transparent 65%,#fff7e9aa 66%,transparent 69%);opacity:.9}.silk{position:absolute;pointer-events:none;background:linear-gradient(145deg,#a40728,#6d001c 40%,#c51a3d 65%,#5a0017);filter:drop-shadow(0 12px 15px #6b071c20)}.silk.top{width:43%;height:190px;top:-75px;left:-5%;border-radius:0 0 65% 35%;transform:rotate(-8deg);clip-path:polygon(0 0,100% 0,80% 52%,53% 86%,20% 100%,0 72%)}.silk.bottom{width:47%;height:190px;right:-5%;bottom:-88px;border-radius:60% 0 0 0;transform:rotate(-9deg);clip-path:polygon(0 68%,28% 34%,57% 15%,100% 0,100% 100%,0 100%)}.silk.left{width:18%;height:230px;left:-12%;top:4%;border-radius:50%;transform:rotate(-35deg);opacity:.9}.hero-inner{position:relative;z-index:2;width:100%;text-align:center;padding:25px 0 0}.hero-kicker{font-size:10px;letter-spacing:4px;text-transform:uppercase;color:var(--wine);font-weight:700;margin-bottom:15px}.hero-title{font:italic 600 clamp(58px,8vw,112px)/.95 var(--serif);letter-spacing:-4px;color:var(--wine);margin:0 auto;display:flex;justify-content:center;align-items:center;gap:20px}.hero-title span{white-space:nowrap}.hero-bottle{width:155px;height:255px;flex:0 0 155px;margin:0 -8px;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;filter:drop-shadow(0 22px 17px #4b1c1b35);transform:rotate(5deg)}.bottle-cap{width:55px;height:42px;background:linear-gradient(90deg,#111,#555,#090909);border-radius:8px 8px 4px 4px;margin-top:0;z-index:2}.bottle-neck{width:42px;height:35px;background:linear-gradient(90deg,#151515,#555,#101010);margin-top:-1px}.bottle-body{width:132px;height:172px;border-radius:30px 30px 19px 19px;background:linear-gradient(90deg,#1b0b12,#201019 18%,#8e1234 43%,#d52a55 58%,#4c071e 88%,#170810);border:4px solid #25151a;position:relative;box-shadow:inset 8px 0 12px #ffffff28,inset -8px 0 12px #0008}.bottle-body:after{content:"";position:absolute;left:12px;right:12px;bottom:20px;height:44px;background:#0b0909;border:1px solid #b89554;display:grid}.bottle-label{position:absolute;top:78px;color:#e9c77d;font:600 11px var(--serif);letter-spacing:1px;z-index:2}.bottle-shine{position:absolute;top:8px;left:12px;width:10px;height:100px;background:#fff7;filter:blur(5px);border-radius:50%}.hero-petal{position:absolute;color:#9f0c2b;font-size:27px;z-index:1;filter:drop-shadow(0 5px 5px #64102220)}.p1{left:14%;top:39%;transform:rotate(28deg)}.p2{left:30%;top:23%;font-size:40px}.p3{right:18%;top:27%;transform:rotate(-25deg)}.p4{right:10%;top:61%;font-size:33px}.p5{left:36%;bottom:21%;font-size:24px}.p6{right:34%;bottom:26%;font-size:23px}.p7{left:7%;top:69%;font-size:34px}.p8{right:8%;top:17%;font-size:29px}.hero-bottom{margin-top:30px;display:flex;flex-direction:column;align-items:center;gap:11px}.hero-bottom small{font:500 15px var(--serif);letter-spacing:4px;color:var(--wine)}.hero-cta-btn{background:#ffffff !important;color:var(--wine) !important;border:2px solid rgba(189,146,85,0.3) !important;padding:14px 32px !important;font-size:14px !important;font-weight:700 !important;letter-spacing:0.5px !important;box-shadow:0 8px 24px rgba(105,11,34,0.2) !important;transition:all 0.3s ease !important}.hero-cta-btn:hover{background:#fffaf3 !important;border-color:var(--gold) !important;transform:translateY(-2px) scale(1.02) !important;box-shadow:0 12px 32px rgba(105,11,34,0.3) !important}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:12px 25px;border-radius:999px;background:var(--wine);color:#fffaf3;border:1px solid var(--wine);font-size:12px;font-weight:700;transition:.25s;cursor:pointer}.btn:hover{background:var(--wine-dark);transform:translateY(-2px);box-shadow:0 8px 20px #650b2030}.btn-light{background:#fff8ed;color:var(--wine);border-color:#fff8ed}.btn-light:hover{background:#f2dfc8}
+.benefits{background:#fffaf4;border-bottom:1px solid #ead9c8}.benefit-grid{display:grid;grid-template-columns:repeat(4,1fr);padding:25px 0}.benefit{display:flex;align-items:center;justify-content:center;gap:13px;border-right:1px solid #d8c5b3;padding:4px 12px}.benefit:last-child{border:0}.benefit-icon{font-size:23px;color:var(--wine)}.benefit strong{display:block;font:600 12px var(--serif);color:var(--wine)}.benefit span{display:block;font-size:10px;color:var(--muted);margin-top:2px}
+.section{padding:62px 0}.section-heading{text-align:center;margin-bottom:30px}.eyebrow{display:flex;align-items:center;justify-content:center;gap:12px;text-transform:uppercase;letter-spacing:3px;color:var(--wine);font-size:9px;font-weight:700}.eyebrow:before,.eyebrow:after{content:"";height:1px;width:25px;background:var(--gold)}.section-heading h2{font:600 clamp(30px,4vw,40px)/1.15 var(--serif);color:var(--wine);margin:10px 0 0}.section-heading h2 em{font-weight:500}
+.categories{background:linear-gradient(120deg,#fff9f1,#f8ecdf)}.category-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}.category-card{background:#f1dfcc;border:1px solid #e8d1ba;border-radius:15px;overflow:hidden;text-align:center;box-shadow:0 5px 14px #67351d0b;transition:.25s}.category-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}.image-placeholder{height:190px;background:linear-gradient(145deg,#f5dfca,#edcfb4);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}.image-placeholder:before{content:"";position:absolute;bottom:15px;width:65%;height:17px;border-radius:50%;background:#9a603a25;filter:blur(9px)}.placeholder-bottle{width:61px;height:105px;border-radius:10px 10px 8px 8px;background:linear-gradient(90deg,#120e0d,#30201b 25%,#090807 78%,#4b3322);position:relative;box-shadow:inset 7px 0 8px #ffffff24,0 12px 15px #5a2e1d28;z-index:1}.placeholder-bottle:before{content:"";position:absolute;top:-20px;left:18px;width:25px;height:22px;background:linear-gradient(90deg,#9b6a25,#f6d28a,#96651f);border-radius:4px 4px 1px 1px}.placeholder-bottle:after{content:"DAGU";position:absolute;top:44px;left:8px;right:8px;padding:5px 0;text-align:center;font:8px var(--serif);color:#e5c27c;border:1px solid #b28b4b}.placeholder-bottle.pink{background:linear-gradient(90deg,#b66d75,#f6c5c6,#a84b60)}.placeholder-bottle.amber{background:linear-gradient(90deg,#8a3515,#e69b3b,#79300e)}.placeholder-bottle.clear{background:linear-gradient(90deg,#c7a68d,#f4e3c9,#b88b68)}.category-card h3{font-size:12px;color:var(--wine);margin:12px 5px 9px;font-weight:700}.category-card .btn{font-size:10px;padding:8px 17px;margin-bottom:13px}
+.products{background:#fbf3e9}.product-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}.product-card{background:#f8eee3;border:1px solid #ead9c8;border-radius:14px;overflow:hidden;text-align:center;position:relative;transition:.25s}.product-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}.product-image{height:195px;background:linear-gradient(145deg,#f7eee3,#f0e1d0);display:grid;place-items:center;position:relative}.product-image .placeholder-bottle{transform:scale(1.02)}.wishlist{position:absolute;right:12px;top:11px;border:0;background:transparent;color:#967e6f;font-size:18px;cursor:pointer;z-index:2}.wishlist.active{color:var(--wine)}.product-info{padding:10px 12px 15px}.product-info h3{font:600 13px var(--serif);margin:0 0 4px;color:#382320}.rating{color:#d69d27;font-size:11px;letter-spacing:1px}.rating small{color:var(--muted);letter-spacing:0;font-size:10px;margin-left:4px}.price{font-size:13px;font-weight:700;margin:5px 0 9px}.product-info .btn{padding:8px 19px;font-size:10px;min-width:115px}.view-all{text-align:center;margin-top:25px}
+.promo{padding:8px 0 60px}.promo-panel{min-height:300px;border-radius:20px;background:url('assets/promo-burgundy.png') center center / cover no-repeat;color:#fff8ee;display:grid;grid-template-columns:1fr .9fr;align-items:center;overflow:hidden;position:relative;padding:35px 50px;box-shadow:var(--shadow)}.promo-panel:after{display:none}.promo-copy{position:relative;z-index:2}.promo-copy h2{font:500 clamp(34px,4.2vw,48px)/1.12 var(--serif);margin:0 0 14px}.promo-copy h2 em{color:#e6bd7b}.promo-copy p{font-size:13px;color:#f2ded2;max-width:360px;margin-bottom:20px}.promo-visual{height:230px;display:grid;place-items:center;position:relative;z-index:1}.promo-placeholder{width:150px;height:185px;border-radius:22px 22px 15px 15px;background:linear-gradient(90deg,#8b4c20,#f2c078 24%,#8e451b 75%,#4c2110);border:4px solid #d3a65e;box-shadow:inset 10px 0 12px #fff5,0 20px 25px #24000c70;position:relative}.promo-placeholder:before{content:"";position:absolute;top:-38px;left:45px;width:55px;height:40px;border-radius:8px 8px 2px 2px;background:linear-gradient(90deg,#b7a18a,#fff1c8,#8b6a42)}.promo-placeholder:after{content:"DAGU";position:absolute;top:72px;left:15px;right:15px;text-align:center;color:#f9dfaa;border:1px solid #f2d7a3;padding:10px 0;font:16px var(--serif)}.promo-rose{position:absolute;font-size:65px;color:#a20b2e;right:3%;bottom:0;filter:drop-shadow(0 7px 10px #26000c66)}
+.about{background:linear-gradient(100deg,#f8ecdf,#fff8ef)}.about-grid{display:grid;grid-template-columns:1fr 1.1fr;align-items:center;gap:75px}.about-visual{min-height:350px;display:grid;place-items:center;position:relative}.about-arch{width:75%;height:330px;border:2px solid var(--gold);border-bottom:0;border-radius:180px 180px 0 0;display:grid;place-items:center;position:relative;background:linear-gradient(145deg,#f6e6d5,#fff9ef)}.about-arch:before{content:"";position:absolute;bottom:0;width:60%;height:22px;border-radius:50%;background:#8c583c22;filter:blur(8px)}.about-arch .placeholder-bottle{transform:scale(1.55);z-index:1}.about-leaf{position:absolute;left:2%;bottom:30px;color:#bba98b;font-size:65px;transform:rotate(-30deg)}.about-copy .eyebrow{justify-content:flex-start}.about-copy h2{font:600 clamp(31px,4vw,42px)/1.15 var(--serif);color:var(--wine);margin:15px 0}.about-copy p{font-size:13px;color:var(--muted);line-height:1.9;max-width:560px;margin-bottom:20px}
+.testimonials{background:#fff8ef}.testimonial-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.testimonial{display:flex;align-items:center;gap:14px;background:#f8eee3;border:1px solid #ead9c8;border-radius:14px;padding:18px 16px;box-shadow:0 4px 12px #5a28100a}.avatar{width:55px;height:55px;border-radius:50%;flex:0 0 55px;background:linear-gradient(145deg,#e5bda1,#a76d57);display:grid;place-items:center;color:#fff8ef;font:600 17px var(--serif);border:2px solid #fff}.testimonial blockquote{margin:0;font-size:11px;line-height:1.55;color:#493632}.testimonial strong{display:block;font-size:10px;color:var(--wine);margin-top:7px}.testimonial .stars{color:#d69d27;font-size:10px}
+.newsletter{padding:45px 0 48px;background:linear-gradient(110deg,#f6e8d8,#fff8ef);position:relative;overflow:hidden}.newsletter-box{max-width:1020px;margin:auto;border:1px solid #ead8c5;border-radius:20px;background:#fffaf3;padding:25px 36px;display:grid;grid-template-columns:auto 1fr 1.2fr;gap:20px;align-items:center;box-shadow:0 8px 25px #6c32110b}.mail-icon{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:var(--wine);color:white;font-size:23px}.newsletter-box h2{font:600 23px var(--serif);color:var(--wine);margin:0 0 3px}.newsletter-box p{font-size:10px;color:var(--muted);margin:0}.subscribe{display:flex;gap:7px}.subscribe input{min-width:0;flex:1;border:1px solid #e7d8ca;border-radius:9px;background:white;padding:12px 14px;font-size:11px;outline:none}.subscribe input:focus{border-color:var(--gold)}.subscribe .btn{border-radius:9px;padding:11px 18px;font-size:10px;white-space:nowrap}
+.footer{background:linear-gradient(120deg,#4a0616,#690b22);color:#fff7ed;padding:48px 0 20px}.footer-grid{display:grid;grid-template-columns:1.25fr 1fr 1fr 1fr;gap:40px;padding-bottom:35px}.footer .brand{color:#fff4e8;margin-bottom:14px}.footer .brand-mark{font-size:38px}.footer-tag{font:italic 15px var(--serif);color:#e6cba9}.footer h3{font-size:12px;margin:5px 0 15px;color:#e6cba9;letter-spacing:.6px}.footer-links{display:grid;gap:7px}.footer-links a,.footer p{font-size:11px;color:#f0ddd0}.footer-links a:hover{color:#e4bd80}.socials{display:flex;gap:8px;margin-top:16px}.socials a{width:29px;height:29px;border:1px solid #d7b47e;border-radius:50%;display:grid;place-items:center;font-size:11px}.socials a:hover{background:#d7b47e;color:var(--wine)}.footer-bottom{border-top:1px solid #c9a16c70;padding-top:16px;display:flex;justify-content:space-between;gap:15px;color:#e8d3c2;font-size:9px}
+.toast{position:fixed;right:22px;bottom:22px;background:var(--wine);color:white;padding:13px 18px;border-radius:10px;font-size:12px;box-shadow:var(--shadow);opacity:0;transform:translateY(12px);pointer-events:none;transition:.25s;z-index:50}.toast.show{opacity:1;transform:translateY(0)}
+@media(max-width:900px){.container{width:calc(100% - 44px)}.navlinks{gap:25px}.hero-title{font-size:75px;gap:9px}.hero-bottle{transform:scale(.85) rotate(5deg);margin:0 -18px}.category-grid,.product-grid{gap:14px}.image-placeholder,.product-image{height:165px}.about-grid{gap:35px}.promo-panel{padding:30px}.testimonial{padding:14px 10px;gap:9px}.avatar{width:45px;height:45px;flex-basis:45px}.newsletter-box{grid-template-columns:auto 1fr}.subscribe{grid-column:2}}
+@media(max-width:650px){.announcement{font-size:8px;letter-spacing:.6px}.header{height:70px}.container{width:calc(100% - 34px)}.brand-mark{font-size:30px}.menu-toggle{display:block}.navlinks{display:none;position:absolute;top:69px;left:0;right:0;background:#fffaf3;padding:18px 25px 22px;box-shadow:0 15px 20px #3d0a1415;flex-direction:column;align-items:flex-start;gap:8px}.navlinks.show{display:flex}.nav-right{gap:10px}.nav-right button:first-child{display:none}.cart-link{font-size:0;gap:5px}.hero{height:auto;min-height:570px;padding:50px 0 30px}.hero-title{font-size:clamp(43px,12vw,66px);letter-spacing:-2px;gap:3px}.hero-bottle{transform:scale(.68) rotate(5deg);margin:0 -34px;flex-basis:120px}.hero-bottom{margin-top:15px}.hero-petal{font-size:20px}.p2{font-size:30px}.silk.top{width:65%}.silk.bottom{width:65%}.benefit-grid{grid-template-columns:1fr 1fr;padding:15px 0;row-gap:13px}.benefit{justify-content:flex-start;border-right:0;padding:5px 9px}.benefit:nth-child(odd){border-right:1px solid #d8c5b3}.benefit-icon{font-size:20px}.benefit strong{font-size:11px}.benefit span{font-size:9px}.section{padding:48px 0}.section-heading{margin-bottom:24px}.section-heading h2{font-size:30px}.category-grid,.product-grid{grid-template-columns:1fr 1fr;gap:12px}.image-placeholder{height:145px}.product-image{height:150px}.category-card h3{font-size:10px;min-height:30px}.category-card .btn{font-size:9px;padding:7px 13px}.product-info{padding:9px 6px 12px}.product-info h3{font-size:11px}.product-info .btn{min-width:0;padding:8px 13px;font-size:9px}.promo{padding:0 0 45px}.promo-panel{grid-template-columns:1fr;padding:28px 23px 15px;text-align:center}.promo-copy h2{font-size:35px}.promo-copy p{margin:0 auto 17px}.promo-visual{height:185px}.promo-placeholder{transform:scale(.8)}.promo-rose{font-size:45px;right:5%;bottom:4px}.about-grid{grid-template-columns:1fr;gap:22px}.about-visual{min-height:270px;order:2}.about-arch{height:260px;width:70%}.about-copy{order:1}.about-copy h2{font-size:32px}.testimonial-grid{grid-template-columns:1fr;gap:10px}.testimonial{padding:14px 16px}.newsletter{padding:35px 0}.newsletter-box{grid-template-columns:auto 1fr;padding:20px;gap:13px}.newsletter-box h2{font-size:21px}.subscribe{grid-column:1/-1}.subscribe input{width:50%}.footer{padding-top:38px}.footer-grid{grid-template-columns:1fr 1fr;gap:27px 18px}.footer-grid>div:first-child{grid-column:1/-1}.footer-bottom{flex-direction:column;gap:7px}.hero:before{inset:0}.hero-title span{white-space:normal}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+
+/* Old Pill Navbar Style */
+.header, header, .topbar {
+  height: auto !important;
+  background: transparent !important;
+  border-bottom: none !important;
+  backdrop-filter: none !important;
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  z-index: 30 !important;
+  padding: 16px 32px 0 !important;
+}
+.nav {
+  max-width: 1280px;
+  height: 73px !important;
+  margin: 0 auto !important;
+  background: #f2e7d5 !important;
+  border: 1px solid #cabb9f !important;
+  border-radius: 999px !important;
+  box-shadow: 0 5px 14px rgba(74, 40, 29, 0.08) !important;
+  padding: 0 32px !important;
+}
+.brand, .logo {
+  display: inline-flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  min-width: auto !important;
+}
+.brand img, .logo img {
+  height: 95px !important;
+  width: auto !important;
+  object-fit: contain !important;
+  display: block !important;
+}
+.hero:before, .hero:after {
+  display: none !important;
+  content: none !important;
+}
+
+/* Footer Typography & Logo Coloring */
+.footer, footer {
+  font-family: var(--serif) !important;
+}
+.footer .brand img, footer .brand img, .foot-logo img, .footlogo img {
+  height: 81px !important;
+  width: auto !important;
+  filter: brightness(0) invert(1) sepia(12%) saturate(400%) hue-rotate(345deg) !important;
+}
+.footer h3, footer h3, .footGrid h3, .foot-grid h3, .footgrid h3 {
+  font-family: var(--serif) !important;
+  font-size: 17px !important;
+  letter-spacing: 0.4px !important;
+}
+.footer-links a, .footer p, .footLinks a, .footGrid p, .foot-links a, .foot-grid p, .footgrid a, .footgrid p {
+  font-family: var(--serif) !important;
+  font-size: 14px !important;
+  line-height: 1.7 !important;
+}
+.footer-tag, .footTag, .foot-tag, .tagline {
+  font-size: 18px !important;
+}
+.footer-bottom, .footBottom, .foot-bottom, .bottom {
+  font-family: var(--serif) !important;
+  font-size: 12px !important;
+}
+.avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+}
+
+/* Reference Product Card Layout */
+.product-card, .product {
+  background: #fffaf4 !important;
+  border: 1px solid #ead8c5 !important;
+  border-radius: 22px !important;
+  padding: 14px !important;
+  text-align: left !important;
+  box-shadow: 0 14px 32px rgba(77, 28, 24, 0.08) !important;
+  display: flex !important;
+  flex-direction: column !important;
+}
+.product-image, .photo {
+  height: 205px !important;
+  border-radius: 14px !important;
+  background: linear-gradient(145deg, #f7eadc, #eed9c4) !important;
+  margin-bottom: 14px !important;
+  overflow: hidden !important;
+}
+.product-info, .details {
+  padding: 0 4px 4px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  flex: 1 !important;
+}
+.card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+.card-head h3 {
+  margin: 0 !important;
+  font: 700 16px var(--serif) !important;
+  color: var(--ink) !important;
+}
+.price-pill {
+  background: #650b20;
+  color: #fffaf3;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+.card-desc {
+  font-size: 11.5px;
+  line-height: 1.5;
+  color: var(--muted);
+  margin: 0 0 12px;
+}
+.card-tags {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+.card-tag {
+  background: #f5e1d0;
+  color: #5a342c;
+  font-size: 10px;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+.card-actions {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 8px;
+  margin-top: auto;
+  align-items: center;
+}
+.detail-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 14px;
+  border-radius: 999px;
+  border: 1px solid #d5b99b;
+  background: #fbf3e9;
+  color: var(--wine);
+  font-size: 11.5px;
+  font-weight: 700;
+  transition: .2s;
+  white-space: nowrap;
+}
+.detail-btn:hover {
+  background: #f2e3d1;
+  border-color: var(--gold);
+}
+.product-card .add-cart, .product .add {
+  width: 100% !important;
+  margin-top: 0 !important;
+  padding: 11px 14px !important;
+  border-radius: 999px !important;
+  font-size: 11.5px !important;
+  font-weight: 700 !important;
+}
+
+/* Category Card matching Reference Layout */
+.category-card {
+  background: #fffaf4 !important;
+  border: 1px solid #ead8c5 !important;
+  border-radius: 22px !important;
+  padding: 14px !important;
+  text-align: left !important;
+  box-shadow: 0 14px 32px rgba(77, 28, 24, 0.08) !important;
+  display: flex !important;
+  flex-direction: column !important;
+}
+.category-card .image-placeholder {
+  height: 205px !important;
+  border-radius: 14px !important;
+  background: linear-gradient(145deg, #f7eadc, #eed9c4) !important;
+  margin-bottom: 14px !important;
+  overflow: hidden !important;
+}
+.category-card .cat-body {
+  padding: 0 4px 4px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.category-card .btn {
+  width: 100% !important;
+  margin-top: auto !important;
+  margin-bottom: 0 !important;
+  padding: 11px 16px !important;
+  border-radius: 999px !important;
+  font-size: 12px !important;
+  font-weight: 700 !important;
+}
+
+/* Fill inside container */
+.image-placeholder img,
+.product-image img,
+.photo img {
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;
+  max-height: none !important;
+  object-fit: cover !important;
+  display: block !important;
+  filter: none !important;
+}
+.product-image a,
+.photo a {
+  width: 100% !important;
+  height: 100% !important;
+  display: block !important;
+}
+
+/* Exact 1:1 aspect ratio container so square images fit without cropping */
+.image-placeholder,
+.product-image,
+.photo {
+  height: auto !important;
+  aspect-ratio: 1 / 1 !important;
+}
+
+/* Let container and image size to exact natural aspect ratio without cropping */
+.image-placeholder,
+.product-image,
+.photo {
+  height: auto !important;
+  aspect-ratio: auto !important;
+}
+.image-placeholder img,
+.product-image img,
+.photo img {
+  width: 100% !important;
+  height: auto !important;
+  object-fit: contain !important;
+}
+
+/* Higher specificity so .category-card .image-placeholder and product cards never crop */
+.category-card .image-placeholder,
+.product-card .product-image,
+.product .photo {
+  height: auto !important;
+  aspect-ratio: auto !important;
+}
+.category-card .image-placeholder img,
+.product-card .product-image img,
+.product .photo img {
+  width: 100% !important;
+  height: auto !important;
+  object-fit: contain !important;
+}
+/* Premium Benefits Bar */
+.benefits {
+  background: linear-gradient(180deg, #fffaf4 0%, #f9efe4 100%) !important;
+  border-top: 1px solid rgba(189, 146, 85, 0.25);
+  border-bottom: 1px solid #e7d4bf !important;
+  padding: 28px 0 !important;
+}
+.benefit-grid {
+  display: grid !important;
+  grid-template-columns: repeat(4, 1fr) !important;
+  gap: 18px !important;
+  padding: 0 !important;
+}
+.benefit {
+  background: #fffdf9;
+  border: 1px solid rgba(189, 146, 85, 0.35) !important;
+  border-radius: 16px;
+  padding: 18px 20px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  gap: 16px !important;
+  box-shadow: 0 8px 22px rgba(77, 28, 24, 0.045);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+.benefit:hover {
+  transform: translateY(-2px);
+  border-color: rgba(189, 146, 85, 0.75) !important;
+  box-shadow: 0 12px 26px rgba(77, 28, 24, 0.08);
+}
+.benefit-icon {
+  width: 46px;
+  height: 46px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: linear-gradient(145deg, #f8ecdc, #efd8be);
+  border: 1px solid rgba(189, 146, 85, 0.45);
+  display: grid;
+  place-items: center;
+  color: var(--wine) !important;
+}
+.benefit strong {
+  font-size: 14px !important;
+  letter-spacing: 0.2px;
+  color: var(--wine) !important;
+}
+.benefit span {
+  font-size: 11px !important;
+  color: var(--muted) !important;
+  margin-top: 3px !important;
+}
+@media (max-width: 900px) {
+  .benefit-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+}
+@media (max-width: 520px) {
+  .benefit-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+/* Clean About Visual: remove arch border, background, and leaf; show image only */
+.about-arch {
+  border: none !important;
+  background: transparent !important;
+  border-radius: 0 !important;
+  width: auto !important;
+  height: auto !important;
+}
+.about-arch:before,
+.about-leaf {
+  display: none !important;
+}
+.about-arch img {
+  max-height: 360px !important;
+  width: auto !important;
+  border-radius: 18px;
+}
+.wishlist svg {
+  width: 18px;
+  height: 18px;
+  display: block;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: transform .2s, fill .2s;
+}
+.wishlist.active svg {
+  fill: var(--wine);
+  stroke: var(--wine);
+  transform: scale(1.08);
+}
+</style>
+</head>
+<body>
+<header class="header"><div class="container nav">
+<a class="brand" href="index.html" aria-label="DAGU Perfume home"><img src="assets/logo.png" alt="DAGU Perfume" style="height:234px;width:auto;display:block"></a>
+<button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+<nav class="navlinks" id="navLinks"><a class="active" href="index.html">Home</a><a href="about.html">About</a><a href="shop.html">Shop</a><a href="contact.html">Contact</a></nav>
+<div class="nav-right"><button aria-label="Search"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg></button><a class="cart-link" href="#products">Your cart <img src="assets/bag.svg" alt="" width="18" height="18" style="display:inline-block;vertical-align:middle"><span class="cart-count" id="cartCount">0</span></a></div>
+</div></header>
+<main>
+<section class="hero" id="home">
+<div class="container hero-inner">
+<div class="hero-bottom" style="margin-top:365px"><a class="btn btn-light hero-cta-btn" href="shop.html">Get now <span>→</span></a></div>
+</div>
+</section>
+<section class="benefits"><div class="container benefit-grid">
+<div class="benefit"><div class="benefit-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12l4 6-10 12L2 9z"/><path d="M2 9h20"/><path d="M12 3l-4 6 4 12 4-12-4-6z"/></svg></div><div><strong>Premium Quality</strong><span>100% Genuine</span></div></div>
+<div class="benefit"><div class="benefit-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M1 3h14v11H1V3zm15 4h3.5l3.5 4v3h-7V7z"/><circle cx="5.5" cy="17.5" r="2.5"/><circle cx="18.5" cy="17.5" r="2.5"/></svg></div><div><strong>Free Shipping</strong><span>On Orders Over ብር 50</span></div></div>
+<div class="benefit"><div class="benefit-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L4 5v6.09c0 5.05 3.41 9.76 8 10.91 4.59-1.15 8-5.86 8-10.91V5l-8-3zm-1.06 13.54L7.4 12l1.41-1.41 2.12 2.12 4.24-4.24 1.41 1.41-5.64 5.66z"/></svg></div><div><strong>Secure Payment</strong><span>Your Safety First</span></div></div>
+<div class="benefit"><div class="benefit-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg></div><div><strong>24/7 Support</strong><span>Always Here</span></div></div>
+</div></section>
+<section class="section categories" id="categories"><div class="container">
+<div class="section-heading"><div class="eyebrow">Our Categories</div><h2>Find Your <em>Signature</em> Scent</h2></div>
+<div class="category-grid">
+<article class="category-card"><div class="image-placeholder"><img src="assets/products/givenchy-gentleman.png" alt="Men's Fragrances" style="max-height:155px;max-width:88%;width:auto;height:auto;object-fit:contain;position:relative;z-index:2;filter:drop-shadow(0 12px 16px rgba(48,18,12,.22))"></div><div class="cat-body"><div class="card-head"><h3>Men's Fragrances</h3><span class="price-pill">12 Scents</span></div><p class="card-desc">Deep aromatic woods, warm amber, and timeless masculine poise.</p><div class="card-tags"><span class="card-tag">Bold & Woody</span><span class="card-tag">Curated</span></div><a class="btn" href="shop.html">Shop Now →</a></div></article>
+<article class="category-card"><div class="image-placeholder"><img src="assets/products/burberry-goddess.png" alt="Women's Fragrances" style="max-height:155px;max-width:88%;width:auto;height:auto;object-fit:contain;position:relative;z-index:2;filter:drop-shadow(0 12px 16px rgba(48,18,12,.22))"></div><div class="cat-body"><div class="card-head"><h3>Women's Fragrances</h3><span class="price-pill">14 Scents</span></div><p class="card-desc">Luminous petals, creamy vanilla, and effortless evening grace.</p><div class="card-tags"><span class="card-tag">Floral & Silk</span><span class="card-tag">Curated</span></div><a class="btn" href="shop.html">Shop Now →</a></div></article>
+<article class="category-card"><div class="image-placeholder"><img src="assets/products/atlantis-extrait.png" alt="Unisex Fragrances" style="max-height:155px;max-width:88%;width:auto;height:auto;object-fit:contain;position:relative;z-index:2;filter:drop-shadow(0 12px 16px rgba(48,18,12,.22))"></div><div class="cat-body"><div class="card-head"><h3>Unisex Fragrances</h3><span class="price-pill">9 Scents</span></div><p class="card-desc">Balanced botanicals crafted for every skin and every occasion.</p><div class="card-tags"><span class="card-tag">Modern Blend</span><span class="card-tag">Curated</span></div><a class="btn" href="shop.html">Shop Now →</a></div></article>
+<article class="category-card"><div class="image-placeholder"><img src="assets/products/ignite-oud.png" alt="Luxury Collection" style="max-height:155px;max-width:88%;width:auto;height:auto;object-fit:contain;position:relative;z-index:2;filter:drop-shadow(0 12px 16px rgba(48,18,12,.22))"></div><div class="cat-body"><div class="card-head"><h3>Luxury Collection</h3><span class="price-pill">8 Scents</span></div><p class="card-desc">Rare aged oud and extrait concentrations in sculptural flacons.</p><div class="card-tags"><span class="card-tag">Private Reserve</span><span class="card-tag">Curated</span></div><a class="btn" href="shop.html">Shop Now →</a></div></article>
+</div></div></section>
+<section class="section products" id="products"><div class="container">
+<div class="section-heading"><div class="eyebrow">Best Sellers</div><h2>Our Popular <em>Perfumes</em></h2></div>
+<div class="product-grid">
+<article class="product-card"><button class="wishlist" aria-label="Add YSL La Nuit de L'Homme to wishlist"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></button><div class="product-image"><a href="product.html?id=ysl-la-nuit"><img src="assets/products/ysl-la-nuit.png" alt="YSL La Nuit de L'Homme" style="max-height:165px;max-width:88%;width:auto;height:auto;object-fit:contain;position:relative;z-index:2;filter:drop-shadow(0 12px 16px rgba(48,18,12,.22))"></a></div><div class="product-info"><div class="card-head"><h3><a href="product.html?id=ysl-la-nuit">YSL La Nuit de L'Homme</a></h3><span class="price-pill">ብር 88.99</span></div><p class="card-desc">Spiced cardamom and bergamot resting on smooth cedar, lavender, and vetiver.</p><div class="card-tags"><span class="card-tag">Signature Scent</span><span class="card-tag">In Stock</span></div><div class="card-actions"><a class="detail-btn" href="product.html?id=ysl-la-nuit">Details</a><button class="btn add-cart">Add to cart</button></div></div></article>
+<article class="product-card"><button class="wishlist" aria-label="Add Elyssia Aura to wishlist"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></button><div class="product-image"><a href="product.html?id=elyssia-aura"><img src="assets/products/elyssia-aura.png" alt="Elyssia Aura" style="max-height:165px;max-width:88%;width:auto;height:auto;object-fit:contain;position:relative;z-index:2;filter:drop-shadow(0 12px 16px rgba(48,18,12,.22))"></a></div><div class="product-info"><div class="card-head"><h3><a href="product.html?id=elyssia-aura">Elyssia Aura Extrait</a></h3><span class="price-pill">ብር 99.99</span></div><p class="card-desc">Radiant white florals and saffron unfolding into silky amber and cashmere musk.</p><div class="card-tags"><span class="card-tag">Signature Scent</span><span class="card-tag">In Stock</span></div><div class="card-actions"><a class="detail-btn" href="product.html?id=elyssia-aura">Details</a><button class="btn add-cart">Add to cart</button></div></div></article>
+<article class="product-card"><button class="wishlist" aria-label="Add Versace Eros to wishlist"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></button><div class="product-image"><a href="product.html?id=versace-eros"><img src="assets/products/versace-eros.png" alt="Versace Eros" style="max-height:165px;max-width:88%;width:auto;height:auto;object-fit:contain;position:relative;z-index:2;filter:drop-shadow(0 12px 16px rgba(48,18,12,.22))"></a></div><div class="product-info"><div class="card-head"><h3><a href="product.html?id=versace-eros">Versace Eros</a></h3><span class="price-pill">ብር 84.99</span></div><p class="card-desc">Vibrant mint and crisp green apple wrapped in warm tonka bean and cedarwood.</p><div class="card-tags"><span class="card-tag">Signature Scent</span><span class="card-tag">In Stock</span></div><div class="card-actions"><a class="detail-btn" href="product.html?id=versace-eros">Details</a><button class="btn add-cart">Add to cart</button></div></div></article>
+<article class="product-card"><button class="wishlist" aria-label="Add Burberry Goddess to wishlist"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></button><div class="product-image"><a href="product.html?id=burberry-goddess"><img src="assets/products/burberry-goddess.png" alt="Burberry Goddess" style="max-height:165px;max-width:88%;width:auto;height:auto;object-fit:contain;position:relative;z-index:2;filter:drop-shadow(0 12px 16px rgba(48,18,12,.22))"></a></div><div class="product-info"><div class="card-head"><h3><a href="product.html?id=burberry-goddess">Burberry Goddess</a></h3><span class="price-pill">ብር 94.99</span></div><p class="card-desc">Luminous lavender and spiced ginger melting into a trio of rich, velvety vanilla.</p><div class="card-tags"><span class="card-tag">Signature Scent</span><span class="card-tag">In Stock</span></div><div class="card-actions"><a class="detail-btn" href="product.html?id=burberry-goddess">Details</a><button class="btn add-cart">Add to cart</button></div></div></article>
+</div><div class="view-all"><a class="btn btn-outline" href="shop.html">Explore All Fragrances →</a></div>
+</div></section>
+<section class="promo"><div class="container"><div class="promo-panel">
+<div class="promo-copy"><h2>Experience the Essence<br>of <em>Luxury</em></h2><p>Discover a world of captivating fragrances that define elegance and style.</p><a class="btn btn-light" href="shop.html">Shop the Collection →</a></div>
+<div class="promo-visual" aria-hidden="true"></div>
+</div></div></section>
+<section class="section about" id="about"><div class="container about-grid">
+<div class="about-visual"><div class="about-arch"><img src="new perfume/assets/Luxury Blue Atlantis Perfume Bottle.png" alt="DAGU Perfume" style="max-height:250px;max-width:88%;width:auto;height:auto;object-fit:contain;position:relative;z-index:2;filter:drop-shadow(0 12px 16px rgba(48,18,12,.22));transform:rotate(-8deg)"></div><div class="about-leaf">❧</div></div>
+<div class="about-copy"><div class="eyebrow">About DAGU Perfume</div><h2>More Than a Fragrance,<br>A Lifestyle</h2><p>At DAGU Perfume, we believe fragrance is more than a scent — it's a statement. Our collection offers timeless elegance, premium quality, and unforgettable impressions.</p><a class="btn" href="about.html">Learn More →</a></div>
+</div></section>
+<section class="section testimonials"><div class="container">
+<div class="section-heading"><div class="eyebrow">Testimonials</div><h2>What Our Customers Say</h2></div>
+<div class="testimonial-grid">
+<article class="testimonial"><div class="avatar"><img src="assets/avatars/sara.png" alt="Sara M."></div><div><blockquote>“Absolutely love the scent! Long-lasting and elegant.”</blockquote><strong>Sara M. <span class="stars">★★★★★</span></strong></div></article>
+<article class="testimonial"><div class="avatar"><img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Daniel K."></div><div><blockquote>“Premium quality. Highly recommended!”</blockquote><strong>Daniel K. <span class="stars">★★★★★</span></strong></div></article>
+<article class="testimonial"><div class="avatar"><img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Marta T."></div><div><blockquote>“A truly luxurious experience.”</blockquote><strong>Marta T. <span class="stars">★★★★★</span></strong></div></article>
+</div></div></section>
+<section class="newsletter"><div class="container"><div class="newsletter-box">
+<div class="mail-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></div><div><h2>Stay in Touch</h2><p>Subscribe to our newsletter for exclusive offers<br>and the latest updates.</p></div>
+<form class="subscribe" id="newsletterForm"><input type="email" placeholder="Your email address" aria-label="Your email address" required><button class="btn" type="submit">Subscribe</button></form>
+</div></div></section>
+</main>
+<footer class="footer" id="footer"><div class="container">
+<div class="footer-grid">
+<div><a class="brand" href="index.html"><img src="assets/logo.png" alt="DAGU Perfume" style="height:44px;width:auto;display:block"></a><div class="footer-tag">Luxury in Every Scent</div><div class="socials"><a href="#" aria-label="Facebook"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg></a><a href="#" aria-label="Instagram"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a><a href="#" aria-label="YouTube"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"/><polygon points="10 9 16 12 10 15 10 9" fill="currentColor" stroke="none"/></svg></a><a href="#" aria-label="Twitter"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a></div></div>
+<div><h3>Quick Links</h3><div class="footer-links"><a href="index.html">Home</a><a href="about.html">About</a><a href="shop.html">Shop</a><a href="contact.html">Contact</a></div></div>
+<div><h3>Customer Care</h3><div class="footer-links"><a href="#footer">FAQs</a><a href="#footer">Shipping Policy</a><a href="#footer">Return Policy</a><a href="#footer">Support</a></div></div>
+<div><h3>Follow Us</h3><p>Follow DAGU Perfume for new arrivals, fragrance inspiration and exclusive updates.</p><div class="footer-links"><a href="mailto:hello@example.com">hello@example.com</a></div></div>
+</div>
+<div class="footer-bottom"><span>© <span id="year"></span> DAGU Perfume. All rights reserved.</span><span>Designed with ♥ for fragrance lovers.</span></div>
+</div></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+const menuToggle=document.getElementById('menuToggle'),navLinks=document.getElementById('navLinks');
+menuToggle.addEventListener('click',()=>{const open=navLinks.classList.toggle('show');menuToggle.setAttribute('aria-expanded',String(open));menuToggle.textContent=open?'×':'☰';});
+document.querySelectorAll('.wishlist').forEach(b=>b.addEventListener('click',()=>{b.classList.toggle('active');}));
+let cart=0;const toast=document.getElementById('toast');let toastTimer;
+document.querySelectorAll('.add-cart').forEach(b=>b.addEventListener('click',()=>{cart++;document.getElementById('cartCount').textContent=cart;toast.textContent='Added to cart · '+cart+' item'+(cart===1?'':'s');toast.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>toast.classList.remove('show'),2200);}));
+document.getElementById('newsletterForm').addEventListener('submit',e=>{e.preventDefault();toast.textContent='Thanks for subscribing! Connect a newsletter service to save subscribers.';toast.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>toast.classList.remove('show'),3000);e.target.reset();});
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+
+<script>
+(function(){
+  const KEY = 'DAGU_cart_count';
+  const getCount = () => Number(localStorage.getItem(KEY) || 0);
+  const setCount = (n) => {
+    localStorage.setItem(KEY, String(n));
+    document.querySelectorAll('.cart-count, .count').forEach(el => el.textContent = String(n));
+  };
+  setCount(getCount());
+  document.addEventListener('click', (e) => {
+    if (e.target.closest('.add-cart, .add, #add')) {
+      setTimeout(() => {
+        const cur = getCount() + 1;
+        setCount(cur);
+      }, 0);
+    }
+  });
+})();
+</script>
+</body></html>
